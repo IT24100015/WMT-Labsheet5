@@ -1,0 +1,121 @@
+/* General Page Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d5dace;
+    color: #333;
+}
+
+/* Navigation Bar */
+.nav {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(0, 51, 102);
+    overflow: hidden;
+    text-align: center;
+}
+
+.nav li {
+    display: inline-block;
+}
+
+.nav li a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.nav li a:hover {
+    background-color: #024;
+}
+
+/* Headings */
+h1, h3, h4 {
+    text-align: center;
+    color: #024;
+}
+
+/* Paragraph Styling */
+p {
+    text-align: center;
+    margin: 10px 20px;
+}
+
+/* Image Styling */
+img {
+    border-radius: 8px;
+}
+
+/* Table Styling */
+.tabble-style {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabble-style th {
+    background-color: #036;
+    color: white;
+    padding: 10px;
+}
+
+.tabble-style td {
+    padding: 8px;
+    text-align: center;
+}
+
+.tabble-style tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.tabble-style tr:hover {
+    background-color: #ddd;
+}
+
+/* Form Styling */
+form {
+    width: 50%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+form input[type="submit"] {
+    background-color: #036;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+form input[type="submit"]:hover {
+    background-color: #024;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #036;
+    color: white;
+    margin-top: 20px;
+}

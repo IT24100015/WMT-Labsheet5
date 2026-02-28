@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>
+        Travel Adventures
+    </title>
+
+    <!-- Link external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--<h2><b>Travel Adventures</b></h2>-->
+
+    <!--Part A: Using Inline CSS-->
+    <h1 style="text-align: center; color: #036; margin-top: 20px;">Travel Adventures</h1>
+
+    <!--Part A: Using Inline CSS-->
+    <p style="text-align: center; margin: 15px; line-height: 1.6;">
+        Hello! <br>
+        We provide Sri lanka's best tourism attractions. <br>
+        We have Hotels in <i>Colombo , Kurunagala , Jaffna , Nuwara Eliya..</i>
+        We have a good transpotation for our guests. Our company has a cab service which is available at each hotel. <br>
+        You can fill the form to activate the newsletts and our services. We are available 24/7. <br> 
+        <b> CONTACT US : 011 1234566 | 011 2334345.</b>
+    </p>
+
+    <!--Part A: Using Inline CSS-->
+    <div style="text-align: center; margin: 20px;">
+        <img 
+            src="image1.jpg" 
+            alt="A beach Situated in Matara Sri lanka"
+            width="400"
+            height="300"
+            style="border: 2px solid;padding:5px;"
+        >
+        <p>
+            <a href="https://unsplash.com/s/photos/beautiful-beach">Visit this for more pictures</a>
+        </p>
+    </div>
+
+    <!--Part B: Navigation Bar using Lists-->
+    <ul class="nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Destinations</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <a href="https://www.srilanka.travel/essence">Click here</a>
+
+    <h3>Packing Essentials</h3>
+    <p><h4>good preparation helps travelers enjoy a safe and comfotable journey.</h4></p>
+    <ol>
+        <li>Clothes</li>
+        <li>Travel Documents</li>
+        <li>Gadgets</li>
+        <ul><li>Lap top</li></ul>
+        <ul><li>Smart phone</li></ul>
+        <ul><li>Torch</li></ul>
+        <li>Toiletries</li>
+    </ol>
+    <hr>
+    <p><h4>Trip Cost Overview</h4></p>
+
+    <!-- Add id for Lab 04 addEventListener section -->
+    <table border="1" cellpadding="8" id="costTable" class="tabble-style">
+        <tr>
+            <th>Item</th>
+            <th>Cost(USD) </th>
+            <th>Notes </th>
+            <th> Included Items</th>
+        </tr>
+
+        <tr>
+            <td> Flight Ticket </td>
+            <td> 1200</td>
+            <td> Round</td>
+            <td><ul><li>Free Transport</li></ul></td>
+        </tr>
+        <tr>
+            <td>Hotel </td>
+            <td> 800</td>
+            <td> 7 nights </td>
+            <td><ul><li>Pool Access</li></ul></td>
+        </tr>
+        <tr>
+            <td>Food</td>
+            <td>400</td>
+            <td>Estimsted</td>
+            <td><ul><li>Breakfast</li></ul></td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <p><h3>Traveler Information</h3></p>
+
+    <p>Please Enter Your Details</p>
+
+    <!-- Add id for form to use in JS -->
+    <form id="travelerForm">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" required><br><br>
+
+        <label for="age">Age:</label><br>
+         <input type="number" id="age" required><br><br>
+           <select id="ageFilter">
+<option value="all">All</option>
+<option value="under18">Under 18</option>
+<option value="adult">18 - 59</option>
+<option value="senior">60+</option>
+</select>
+        <br><br>
+
+        <label for="email">Email:</label><br>
+         <input type="email" id="email" required><br><br>
+
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <hr>
+
+
+
+    <!-- NEW for Lab 04: empty table for registered travelers -->
+    <h3>Registered Travelers</h3>
+    <table id="travelerTable" class="tabble-style" border="1" cellpadding="8">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Email</th>
+        <th>Action</th>
+    </tr>
+</table>
+
+    <hr>
+
+    <footer>
+        <p>Created by : Kamal Perera</p>
+    </footer>
+
+    <!-- NEW: link the JavaScript file for DOM logic -->
+    <script src="script.js"></script>
+</body>
+</html>
